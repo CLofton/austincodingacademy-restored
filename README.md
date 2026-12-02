@@ -25,9 +25,10 @@ Bluehost began returning 403/406 responses.
 
 ## Production cutover
 
-GitHub Pages is configured for `austincodingacademy.com`. At Bluehost DNS,
-point the apex A record to GitHub Pages and the `www` CNAME to
-`clofton.github.io`. Do not change the existing Google Workspace MX records.
+GitHub Pages is ready for `austincodingacademy.com`; `CNAME.production` contains
+the production domain claim to enable at cutover. At Bluehost DNS, point the
+apex A record to GitHub Pages and the `www` CNAME to `clofton.github.io`. Do not
+change the existing Google Workspace MX records.
 
 GitHub's current apex addresses should be confirmed in its Pages documentation
 before changing DNS. Restore the original WordPress site instead if dynamic
